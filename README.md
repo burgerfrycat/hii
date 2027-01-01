@@ -1,4 +1,6 @@
 # info wowow
+
+heya dudes im burgerfrycat or burger fry kitty
 <details>
 <summary>fandoms</summary>
 
